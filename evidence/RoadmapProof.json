@@ -1,0 +1,49 @@
+{
+  "sha256": "b0e4d9db0bd9bdf4f45201433b31aea8188d5104d8cd41b05f99216089c25578",
+  "deploy": {
+    "hash": "0x09372dc3d200aab0d44575d727bc2a5e554fb4a15a5c359a5a39520c959d96ef",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xd72f03CeF43451373AD345429a8a72957564Bb32",
+  "write": {
+    "hash": "0xfa66473bf3c784362af451694e28344010adcf5f6536fe3d87715214a2f4ed57",
+    "key": "0x76311cdde0a21830f69705d0059ba2de00e9793e-d2eb86b1e81d4f31a62fa48edc3a489a",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "result": {
+    "milestones": [
+      [
+        "2.32.2",
+        "2024-05-21",
+        "ON_TIME"
+      ],
+      [
+        "2.32.3",
+        "2024-05-29",
+        "ON_TIME"
+      ]
+    ],
+    "package": "requests",
+    "terms": [
+      [
+        "2.32.2",
+        "2024-05-29"
+      ],
+      [
+        "2.32.3",
+        "2024-05-29"
+      ]
+    ],
+    "verdict": "ALL_ON_TIME"
+  },
+  "expected": "ALL_ON_TIME",
+  "passed": true
+}

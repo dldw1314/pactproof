@@ -1,0 +1,36 @@
+{
+  "sha256": "cc3d05539ee7cd5f0cc6897aa856b361c5e0187e0f33c94ce77698ecbcfbf1eb",
+  "deploy": {
+    "hash": "0x4c89629aa8932cbd6f006aa6c3bf82d3d5b6241a256d1a6e2c916b4155bf626a",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0x2015BD70872CfC7ad3a9f216c67931ad4c58Db93",
+  "write": {
+    "hash": "0x0a1c070e7a896851c9041f810db4a874b4fe1cb424fbde10b1d120b109abc152",
+    "key": "0x56ffa8b6ae1cf242879cbf11ded8c6c6f17e33e2-d3866c50dd3447ff82cb45a952e78b85",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "result": {
+    "archives": [
+      "requests-2.32.3.tar.gz"
+    ],
+    "declared": "Apache-2.0",
+    "package": "requests",
+    "source": "https://pypi.org/pypi/requests/2.32.3/json",
+    "terms": [
+      "2.32.3",
+      "Apache-2.0"
+    ],
+    "verdict": "DECLARATION_MATCH"
+  },
+  "expected": "DECLARATION_MATCH",
+  "passed": true
+}

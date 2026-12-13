@@ -1,0 +1,33 @@
+{
+  "sha256": "1c967195b49c23d8fece96dd84e7f781f929771f8ca7aa27ee92445266bd95be",
+  "deploy": {
+    "hash": "0xd6d108a91f71274a7f887adb0a942da62c3d7f8234147ed9263271a4b393ad26",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0x8B34570707bF1d7B369D14301e3edB7D6410CEe4",
+  "write": {
+    "hash": "0x5646e8fda7aeb69849830cf758f44a4706e5aaa22157737a32ba1a17ec9c00bd",
+    "key": "0xb3026eda4bae5b1eaf318ed33ad2595e9941ac15-0232571248f7410aa826397c3720e79c",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "result": {
+    "first_available": "2024-05-29",
+    "package": "requests",
+    "source": "https://pypi.org/pypi/requests/2.32.3/json",
+    "terms": [
+      "2.32.3",
+      "2024-05-29"
+    ],
+    "verdict": "ON_TIME"
+  },
+  "expected": "ON_TIME",
+  "passed": true
+}

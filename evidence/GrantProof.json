@@ -1,0 +1,42 @@
+{
+  "sha256": "5e832daadc7103cc447575066d80d7f640c38542fc7c750cf4f0f39c927f9533",
+  "deploy": {
+    "hash": "0xf3019f9f63e5113af6b3506ff15a9c524bdbe9c72c60b3169e6c21c183e19cab",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xf6f1D0F6d343F9EF4Cecff020463B3BB2EEFBf71",
+  "write": {
+    "hash": "0xee3d96a1441b8f94fc715da244b4bae7e70737d75a9711f053354906ebc294f0",
+    "key": "0xa440238fc4bb022513bc6d480ce047eff7438892-82994527f4d045e09e4b2dcef8ffa34c",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "result": {
+    "matches": [
+      [
+        "requests-2.32.3.tar.gz",
+        "sdist",
+        "2024-05-29",
+        "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760",
+        false
+      ]
+    ],
+    "package": "requests",
+    "source": "https://pypi.org/pypi/requests/2.32.3/json",
+    "terms": [
+      "2.32.3",
+      "2024-05-29",
+      "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760"
+    ],
+    "verdict": "DELIVERED"
+  },
+  "expected": "DELIVERED",
+  "passed": true
+}

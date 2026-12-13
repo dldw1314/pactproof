@@ -1,0 +1,36 @@
+{
+  "sha256": "ff8c72a7f352a95727ab6621b203bd9a3ee09d042fe3e764e5eed73a219179dc",
+  "deploy": {
+    "hash": "0x9b3fc460551e65a27a39062c04a6f6c508d61413cfe125e66e913e14ae3f595c",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xC0904e8aB9615eC2CA12B8639672f18EBEBdCd88",
+  "write": {
+    "hash": "0x704a405308f8882caaa10e3185b6bfbad619b1f1969cfa86bb6f576a47732b3e",
+    "key": "0xcae117ff0c0978cc699d94e2499aad52dc1d6846-c581e3f73d2c4279b5a8fec88ccadbdd",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "result": {
+    "differences": [],
+    "package": "requests",
+    "sources": [
+      "https://pypi.org/pypi/requests/2.32.3/json",
+      "https://pypi.org/pypi/requests/json"
+    ],
+    "terms": [
+      "2.32.3",
+      "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760"
+    ],
+    "verdict": "CORROBORATED"
+  },
+  "expected": "CORROBORATED",
+  "passed": true
+}
